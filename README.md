@@ -1,10 +1,10 @@
 # 👻 Shadow of a Doubt: A First-Person Magic Shooter
 
-[<img src="Screenshot.png" alt="Shadow of a Doubt gameplay: casting a wind spell at two green ghosts in the witch’s house" width="100%">](https://github.com/AbdulDevHub/Shadow-of-a-Doubt/releases/latest)
+[<img src=".github/readme-header.webp" alt="Shadow of a Doubt gameplay: casting a wind spell at two green ghosts in the witch’s house" width="100%">](https://github.com/AbdulDevHub/Shadow-of-a-Doubt/releases/latest)
 
-[![Download for Windows](https://img.shields.io/badge/download-Windows-2ea44f?style=for-the-badge)](https://github.com/AbdulDevHub/Shadow-of-a-Doubt/releases/latest)
-![Engine: Unity](https://img.shields.io/badge/engine-Unity-222222?logo=unity&logoColor=white&style=for-the-badge)
-![Language: C#](https://img.shields.io/badge/language-C%23-512BD4?style=for-the-badge)
+[<picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/download-Windows.svg?variant=secondary&amp;split=true&amp;mode=dark&amp;logo=ri:LuDownload"><img src="https://shieldcn.dev/badge/download-Windows.svg?variant=secondary&amp;split=true&amp;mode=light&amp;logo=ri:LuDownload" alt="Download for Windows"></picture>](https://github.com/AbdulDevHub/Shadow-of-a-Doubt/releases/latest)
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/engine-Unity.svg?variant=secondary&amp;split=true&amp;mode=dark&amp;logo=unity"><img src="https://shieldcn.dev/badge/engine-Unity.svg?variant=secondary&amp;split=true&amp;mode=light&amp;logo=unity" alt="Engine: Unity"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/language-C%23.svg?variant=secondary&amp;split=true&amp;mode=dark&amp;logo=ri:LuCode"><img src="https://shieldcn.dev/badge/language-C%23.svg?variant=secondary&amp;split=true&amp;mode=light&amp;logo=ri:LuCode" alt="Language: C#"></picture>
 
 ---
 
